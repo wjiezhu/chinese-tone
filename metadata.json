@@ -1,0 +1,7 @@
+{
+  "name": "SCD-Tone Vision Pro",
+  "description": "A professional speech tone correction tool for Moroccan Chinese Bridge contestants, featuring real-time pitch tracking, multi-language diagnostics, and gamified feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
